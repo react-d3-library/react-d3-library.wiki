@@ -1,6 +1,6 @@
 Welcome to the react-d3-library wiki!
 
-To start using the library import first install it into your repository.
+To start using the library first install it into your repository.
 
     npm install --save react-d3-library
 
