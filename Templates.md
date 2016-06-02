@@ -1,0 +1,1 @@
+Our templates will use pre-composed React Components that will take an object as props. We will use the same steps as our regular Component, but will instead use a template component. 
