@@ -2,7 +2,7 @@
 
 In the file with your D3 code you would like to convert into a react component, first create a node for D3 to work with. Then where ever your D3 code grabs the document replace that document element with the node. Then export that node into the file with your React Component.
 
-import d3 from 'd3';
+    import d3 from 'd3';
 var node = document.createElement('div');
 
 var width = 960,
