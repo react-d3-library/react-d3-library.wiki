@@ -32,4 +32,4 @@ In the file with your D3 code you would like to convert into a react component, 
      module.exports = node
 
 
-[React Code](https://github.com/react-d3-library/react-d3-library/wiki/React_Code)
+[React Code](https://github.com/react-d3-library/react-d3-library/wiki/React-Code)
