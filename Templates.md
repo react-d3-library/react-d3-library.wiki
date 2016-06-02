@@ -12,7 +12,7 @@ Make a file for your object. We will refer to this object as data from now on.
 
 `const data = {}`
 
-
+####width, height
 All objects will have a height and width property that will describe the size of the svg element you will be rendering. You don't need to take into account margins, as there is a property for that as well.  Keep in mind that the values will represent pixels, but should be numbers,
 
 `500` or `750`
@@ -26,8 +26,9 @@ data.height = 750;
 
 Next we will dive in to each individual template and the properties you can use to customize them.
 
-Area Chart:
+###Area Chart
 
+####.x_display_name, .y_display_name
 For Area Chart, we can customize the axis label names using these two properties.
 
 ```
@@ -36,11 +37,13 @@ data.x_display_name = 'X VALUE';
 data.y_display_name = 'Y VALUE';
 ```
 
+####.area_class
 We can also provide class names to elements so we can reference them in our CSS file:
 `.area_class` will apply a class name to the area of the chart filled in by the data.
 As an example, we are giving our area a class name of 'area' and can now make stylistic changes to it within our CSS.
 `data.area_class = 'area';`
 
+####.axisLine_class
 We can also do the same for our axis lines.
 `data.axisLine_class = 'axisLine';`
 
