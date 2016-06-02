@@ -5,7 +5,7 @@ After building up this object, require in our library, create the React Componen
 Lastly, pass the built up object as props to your React D3 Library Template Component, and you're good to go.
 
 Building Up the Object:
-
+#data
 Depending on which template you have chosen, we will guide you through building an object that when passed to the template component, which automate many of D3's functionality.
 
 Make a file for your object. We will refer to this object as data from now on.
@@ -23,7 +23,24 @@ data.width = 500;
 data.height = 750;
 ```
 
-
+Next we will dive in to each individual template and the properties you can use to customize them.
 
 Area Chart:
+
+For Area Chart, we can customize the axis label names using these two properties.
+
+```
+// Display names to run along x and y axis
+data.x_display_name = 'X VALUE';
+data.y_display_name = 'Y VALUE';
+```
+
+We can also provide class names to elements so we can reference them in our CSS file:
+`.area_class` will apply a class name to the area of the chart filled in by the data.
+As an example, we are giving our area a class name of 'area' and can now make stylistic changes to it within our CSS.
+`data.area_class = 'area';`
+
+We can also do the same for our axis lines.
+`data.axisLine_class = 'axisLine';`
+
 
