@@ -47,4 +47,18 @@ As an example, we are giving our area a class name of 'area' and can now make st
 We can also do the same for our axis lines.
 `data.axisLine_class = 'axisLine';`
 
+####.dataset
+Here is where we will provide the data for the chart.
+Should be an array of objects where the first property of each object is the x-value and the second is the y-value. Keep in mind, the x-values should be sorted in ascending order.
+```
+data.dataset = [
+  {xValue : 1, yValue: 40},
+  {xValue : 2, yValue: 63}, 
+  {xValue : 3, yValue: 52}, 
+  {xValue : 4, yValue: 59}, 
+  {xValue : 5, yValue: 79}
+  ...
+]
+```
 
+###Bar Chart
