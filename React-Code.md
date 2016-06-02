@@ -42,7 +42,7 @@ This will work for all static D3 code.  It will also work for event listeners as
 		function zoomed() {
 			//reselect DOM elements if they are in an event listener
 		  var body = d3.select('body');
-		  var circle = d3.selectAll('circle');
+		  var circle = body.selectAll('circle');
 		  var transform = d3.event.transform;
 		  circle.attr("transform", function(d) {
 		    return "translate(" + transform.applyX(d[0]) + "," + transform.applyY(d[1]) + ")";
