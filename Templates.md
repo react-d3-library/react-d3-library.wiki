@@ -12,7 +12,7 @@ Make a file for your object. We will refer to this object as data from now on.
 
 `const data = {}`
 
-####width, height
+####.width, .height
 All objects will have a height and width property that will describe the size of the svg element you will be rendering. You don't need to take into account margins, as there is a property for that as well.  Keep in mind that the values will represent pixels, but should be numbers,
 
 `500` or `750`
