@@ -1,4 +1,3 @@
-<a name ='top></a>
 Our templates will use pre-composed React Components that will take an object as props.
 This object will hold the raw data for your template as well as information that will help you customize your chart.
 
