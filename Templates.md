@@ -136,3 +136,22 @@ data.barClass = 'barChart';
 ```
 
 ##<a href='line_chart'>Line Chart</a>
+
+####.dataset(array)
+We will be providing our Line Chart an array of objects which will describe the line over a period of time. As the majority of line graphs describe some type of data through the course of time, this template will only be taking data in the appropriate javascript date format (%d-%b-%y).
+```'25-Apr-16'```
+We will be adding more available formats very very soon!
+
+To enter the data, each object will have a `time` property whose value will be the appropriate data format, and it will also have a value property that will describe the height of the line for that moment in time.
+
+```javascript
+data.dataset = [
+  {time: '24-Apr-07', value: 93.24},
+  {time: '25-Apr-07', value: 95.35 },
+  {time: '26-Apr-07', value: 98.84 },
+  {time: '27-Apr-07', value: 99.92 },
+  {time: '30-Apr-07', value: 99.80 },
+  {time: '1-May-07', value: 99.47},
+  ...
+]
+```
