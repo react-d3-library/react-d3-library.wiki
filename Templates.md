@@ -1,4 +1,4 @@
-Our templates will use pre-composed React Components that will take an object as props.
+<a name ='top></a>Our templates will use pre-composed React Components that will take an object as props.
 This object will hold the raw data for your template as well as information that will help you customize your chart.
 
 After building up this object, require in our library, create the React Component D3 template that you would like to use, then set the state.
@@ -35,6 +35,7 @@ data.height = 750;
 Next we will dive in to each individual template and the properties you can use to customize them.
 
 ##<a name='area_chart'>Area Chart</a>
+[(back to top)](Templates#top)
 
 ####.dataset(array)
 Here is where we will provide the data for the chart.
@@ -71,6 +72,7 @@ We can also do the same for our axis lines.
 
 
 ##<a name='bar_chart'>Bar Chart</a>
+[(back to top)](Templates#top)
 
 ####.dataset(array)
 We will be providing the data for the Bar Chart as an array of objects. Each object will have a label property whose value is the name, or category, of that specific bar. The other property will be a value property that will describe the height of the bar.
@@ -136,6 +138,7 @@ data.barClass = 'barChart';
 ```
 
 ##<a name='line_chart'>Line Chart</a>
+[(back to top)](Templates#top)
 
 ####.dataset(array)
 We will be providing our Line Chart an array of objects which will describe the line over a period of time. As the majority of line graphs describe some type of data through the course of time, this template will only be taking data in the appropriate javascript date format (%d-%b-%y).
@@ -213,5 +216,6 @@ data.lineClass = 'lineChart';
 ```
 
 ##<a name='pie_chart'>Pie Chart</a>
+[(back to top)](Templates#top)
 
 ####.dataset(object)
