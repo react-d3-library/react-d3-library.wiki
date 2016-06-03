@@ -20,7 +20,7 @@ Make a file for your object. We will refer to this object as data from now on.
 
 `const data = {}`
 
-####.width, .height
+####.width(value), .height(value)
 All objects will have a height and width property that will describe the size of the svg element you will be rendering. You don't need to take into account margins, as there is a property for that as well.  Keep in mind that the values will represent pixels, but should be numbers,
 
 `500` or `750`
@@ -36,7 +36,7 @@ Next we will dive in to each individual template and the properties you can use 
 
 ##<a name='area_chart'>Area Chart</a>
 
-####.x_display_name, .y_display_name
+####.x_display_name(string), .y_display_name(string)
 For Area Chart, we can customize the axis label names using these two properties.
 
 ```javascript
@@ -45,17 +45,17 @@ data.x_display_name = 'X VALUE';
 data.y_display_name = 'Y VALUE';
 ```
 
-####.area_class
+####.area_class(string)
 We can also provide class names to elements so we can reference them in our CSS file:
 `.area_class` will apply a class name to the area of the chart filled in by the data.
 As an example, we are giving our area a class name of 'area' and can now make stylistic changes to it within our CSS.
 `data.area_class = 'area';`
 
-####.axisLine_class
+####.axisLine_class(string)
 We can also do the same for our axis lines.
 `data.axisLine_class = 'axisLine';`
 
-####.dataset
+####.dataset(array)
 Here is where we will provide the data for the chart.
 Should be an array of objects where the first property of each object is the x-value and the second is the y-value. Keep in mind, the x-values should be sorted in ascending order.
 ```javascript
@@ -71,7 +71,7 @@ data.dataset = [
 
 ##<a name='bar_chart'>Bar Chart</a>
 
-####.margins
+####.margins(object)
 For the Area Chart, we can customize the margins of the svg elements by providing values that will be subtracted from the overall svg size.
 
 ```javascript
@@ -81,7 +81,7 @@ Properties of data.margin can only be `top`, `right`, `bottom`, or `left`.
 The values of these properties can only be numerical, non-negative values.
 Also remember that if your margins in one direction exceed your svg size, you will not see your visualization!
 
-####.y_display_name
+####.y_display_name(string)
 For Bar Chart, we can customize the y axis label name using this property.
 
 ```javascript
@@ -98,11 +98,12 @@ data.fill = ['lemonChiffon']
 All bars will now be filled with your excellent choice!
 
 If you add more colors, each subsequent color will then fill the next bar, and will revert back to the default color if there are less colors than data points.
-
 ```javascript
 data.fill['lemonChiffon', 'aliceblue', 'sandybrown', 'darksalmon']
 ```
 This would have your first bar filled with the lemonChiffon color, the next with aliceblue, the third bar filled with sandybrown, and the fourth bar with darksalmon. If there are more bars after that, they will be filled with the default color that you have established which in this example is lemonChiffon.
 
 *<em>If you do not use data.fill, the default color of bars will be steel blue.</em>
+
+
 
