@@ -89,6 +89,18 @@ data.y_display_name = 'Y VALUE';
 ```
 
 ####.fill(optional)
-Colors are optional for each bar
-// If colors are not given, bars will default to 'steelblue'
-data.fill = [];
+You can also describe the colors for each bar in the graph, or designate a color for all bars.
+Remember, all colors must be CSS appropriate and also strings.
+The first element in data.fill will act as the default color for all bars.
+```javascript
+data.fill = ['lemonChiffon']
+```
+All bars will now be filled with your excellent choice!
+
+If you add more colors, each subsequent color will then fill the next bar, and will revert back to the default color if there are less colors than data points.
+
+```javascript
+data.fill['lemonChiffon', 'aliceblue', 'sandybrown', 'darksalmon']
+```
+This would have your first bar filled with the lemonChiffon color, the next with aliceblue, the third bar filled with sandybrown, and the fourth bar with darksalmon. If there are more bars after that, they will be filled with the default color that you have established which in this example is lemonChiffon.
+
