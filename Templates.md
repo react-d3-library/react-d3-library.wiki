@@ -1,4 +1,4 @@
-Our templates will use pre-composed React Components that will take an object as props.
+<a name='top'>Our</a> templates will use pre-composed React Components that will take an object as props.
 This object will hold the raw data for your template as well as information that will help you customize your chart.
 
 After building up this object, require in our library, create the React Component D3 template that you would like to use, then set the state.
@@ -68,7 +68,7 @@ As an example, we are giving our area a class name of 'area' and can now make st
 ####.axisLine_class(string)
 We can also do the same for our axis lines.
 `data.axisLine_class = 'axisLine';`
-[(back to top)](Templates)
+[(back to top)](Templates#top)
 
 ##<a name='bar_chart'>Bar Chart</a>
 
