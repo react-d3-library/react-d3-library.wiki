@@ -28,4 +28,6 @@ All of this functionality has to be put in a custom event listener we refer to a
         }
     }
 
+If you are using timers proceed to the Timers section of the Wiki.
+
 [Timers](https://github.com/react-d3-library/react-d3-library/wiki/Timers)
