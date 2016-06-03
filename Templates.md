@@ -36,6 +36,20 @@ Next we will dive in to each individual template and the properties you can use 
 
 ##<a name='area_chart'>Area Chart</a>
 
+####.dataset(array)
+Here is where we will provide the data for the chart.
+Should be an array of objects where the first property of each object is the x-value and the second is the y-value. Keep in mind, the x-values should be sorted in ascending order.
+```javascript
+data.dataset = [
+  {xValue : 1, yValue: 40},
+  {xValue : 2, yValue: 63}, 
+  {xValue : 3, yValue: 52}, 
+  {xValue : 4, yValue: 59}, 
+  {xValue : 5, yValue: 79},
+  ...
+]
+```
+
 ####.x_display_name(string), .y_display_name(string)
 For Area Chart, we can customize the axis label names using these two properties.
 
@@ -55,24 +69,23 @@ As an example, we are giving our area a class name of 'area' and can now make st
 We can also do the same for our axis lines.
 `data.axisLine_class = 'axisLine';`
 
+
+##<a name='bar_chart'>Bar Chart</a>
+
 ####.dataset(array)
-Here is where we will provide the data for the chart.
-Should be an array of objects where the first property of each object is the x-value and the second is the y-value. Keep in mind, the x-values should be sorted in ascending order.
+We will be providing the data for the Bar Chart as an array of objects. Each object will have a label property whose value is the name, or category, of that specific bar. The other property will be a value property that will describe the height of the bar.
+
 ```javascript
 data.dataset = [
-  {xValue : 1, yValue: 40},
-  {xValue : 2, yValue: 63}, 
-  {xValue : 3, yValue: 52}, 
-  {xValue : 4, yValue: 59}, 
-  {xValue : 5, yValue: 79}
+  {label: apples, value: 25},
+  {label: oranges, value: 30},
+  {label: surfboards, value: 150},
   ...
 ]
 ```
 
-##<a name='bar_chart'>Bar Chart</a>
-
 ####.margins(object)
-For the Area Chart, we can customize the margins of the svg elements by providing values that will be subtracted from the overall svg size.
+For the Bar Chart, we can customize the margins of the svg elements by providing values that will be subtracted from the overall svg size.
 
 ```javascript
 data.margins = {top: 20, right: 10, bottom: 0, left: 10}
