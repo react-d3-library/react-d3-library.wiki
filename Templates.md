@@ -69,4 +69,9 @@ data.dataset = [
 ]
 ```
 
-###Bar Chart
+###<a name='bar_chart'>Bar Chart</a>
+
+####.margins
+For the Area Chart, we can customize the margins of the svg elements by providing values that will be subtracted from the overall svg size.
+
+```
