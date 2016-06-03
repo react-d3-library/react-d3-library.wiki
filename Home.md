@@ -15,7 +15,7 @@ If you do have functionality that should trigger on load and/or you are using ca
 
 If you are using D3 timers and want to be sure to prevent memory leaks take a look at this:
 
-[Timers](https://github.com/react-d3-library/react-d3-library/wiki/Timers):
+[Timers](https://github.com/react-d3-library/react-d3-library/wiki/Timers)
 
 If you just want some easy to use graphs and charts without writing your own D3 code, checkout out template libaray:
 
