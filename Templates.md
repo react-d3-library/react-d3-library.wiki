@@ -217,3 +217,18 @@ data.lineClass = 'lineChart';
 ##<a name='pie_chart'>Pie Chart</a>
 
 ####.dataset(object)
+We will be providing our Pie Chart an array of objects which will describe the amount filled in per pie slice.
+Our template will automatically calculate the appropriate percentages based on the values of the object.
+Each object will have a label property, whose value should be a string, that will display the label for that slice.
+It will also have a quantity property whose value, should be a non-negative integer, will represent the size of the pie slice.
+
+```javascript
+data.dataset = [
+  {label: 'dogs', quantity: 140},
+  {label: 'cats', quantity: 91},
+  {label: 'hamsters', quantity: 88},
+  {label: 'parrots', quantity: 74},
+  {label: 'rabbits', quantity: 63},
+  ...
+]
+```
