@@ -34,7 +34,7 @@ data.height = 750;
 Next we will dive in to each individual template and the properties you can use to customize them.
 
 ##<a name='area_chart'>Area Chart</a>
-Important! Don't forget to build your `data` [object](Templates#build_data) before proceeding to customizing your Template
+Important! Don't forget to build your `data` [object](Templates#build_data) before proceeding to customizing your Template.
 
 ####.dataset(array)
 We will be providing the data for our Area Chart as an array of objects. The first property of each object is the x-value and the second is the y-value. Keep in mind, the x-values should be sorted in ascending order.
@@ -70,6 +70,7 @@ We can also do the same for our axis lines.
 [(back to top)](Templates#top)
 
 ##<a name='bar_chart'>Bar Chart</a>
+Important! Don't forget to build your `data` [object](Templates#build_data) before proceeding to customizing your Template.
 
 ####.dataset(array)
 We will be providing the data for the Bar Chart as an array of objects. Each object will have a label property whose value is the name, or category, of that specific bar. The other property will be a value property that will describe the height of the bar.
@@ -136,6 +137,7 @@ data.barClass = 'barChart';
 [(back to top)](Templates#top)
 
 ##<a name='line_chart'>Line Chart</a>
+Important! Don't forget to build your `data` [object](Templates#build_data) before proceeding to customizing your Template.
 
 ####.dataset(array)
 We will be providing the data for our Line Chart as an array of objects which will describe the line over a period of time. As the majority of line graphs describe some type of data through the course of time, this template will only be taking data in the appropriate javascript date format (%d-%b-%y).
@@ -214,6 +216,7 @@ data.lineClass = 'lineChart';
 [(back to top)](Templates#top)
 
 ##<a name='pie_chart'>Pie Chart</a>
+Important! Don't forget to build your `data` [object](Templates#build_data) before proceeding to customizing your Template.
 
 ####.dataset(object)
 We will be providing the data for our Pie Chart as an array of objects which will describe the amount filled in per pie slice.
@@ -250,6 +253,7 @@ data.arcClass = 'arc';
 
 
 ##<a name='scatterplot'>Scatter Plot</a>
+Important! Don't forget to build your `data` [object](Templates#build_data) before proceeding to customizing your Template.
 
 ####.dataset(object)
 We will be providing the data for our Scatter Plot as an array of objects which will describe the data points within the chart.
