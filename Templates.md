@@ -68,7 +68,7 @@ As an example, we are giving our area a class name of 'area' and can now make st
 ####.axisLine_class(string)
 We can also do the same for our axis lines.
 `data.axisLine_class = 'axisLine';`
-[(back to top)](Templates#top)
+[(back to top)](Templates)
 
 ##<a name='bar_chart'>Bar Chart</a>
 
