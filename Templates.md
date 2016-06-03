@@ -77,3 +77,13 @@ For the Area Chart, we can customize the margins of the svg elements by providin
 ```javascript
 data.margins = {top: 20, right: 10, bottom: 0, left: 10}
 ```
+Properties of data.margin can only be `top`, `right`, `bottom`, or `left`.
+The values of these properties can only be numerical, non-negative values.
+Also remember that if your margins in one direction exceed your svg size, you will not see your visualization!
+
+##.y_display_name
+For Bar Chart, we can customize the y axis label name using this property.
+
+```javascript
+data.y_display_name = 'Y VALUE';
+```
