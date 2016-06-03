@@ -27,7 +27,7 @@ All objects will have a height and width property that will describe the size of
 
 as opposed to using a string indicating pixels.
 
-```
+```javascript
 data.width = 500;
 data.height = 750;
 ```
@@ -39,7 +39,7 @@ Next we will dive in to each individual template and the properties you can use 
 ####.x_display_name, .y_display_name
 For Area Chart, we can customize the axis label names using these two properties.
 
-```
+```javascript
 // Display names to run along x and y axis
 data.x_display_name = 'X VALUE';
 data.y_display_name = 'Y VALUE';
@@ -58,7 +58,7 @@ We can also do the same for our axis lines.
 ####.dataset
 Here is where we will provide the data for the chart.
 Should be an array of objects where the first property of each object is the x-value and the second is the y-value. Keep in mind, the x-values should be sorted in ascending order.
-```
+```javascript
 data.dataset = [
   {xValue : 1, yValue: 40},
   {xValue : 2, yValue: 63}, 
@@ -74,4 +74,6 @@ data.dataset = [
 ####.margins
 For the Area Chart, we can customize the margins of the svg elements by providing values that will be subtracted from the overall svg size.
 
+```javascript
+data.margins = {top: 20, right: 10, bottom: 0, left: 10}
 ```
