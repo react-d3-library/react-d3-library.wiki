@@ -1,5 +1,5 @@
-<a name ='top></a>Our templates will use pre-composed React Components that will take an object as props.
-This object will hold the raw data for your template as well as information that will help you customize your chart.
+<a name ='top>Our templates will use pre-composed React Components that will take an object as props.
+This object will hold the raw data for your template as well as information that will help you customize your chart.</a>
 
 After building up this object, require in our library, create the React Component D3 template that you would like to use, then set the state.
 
