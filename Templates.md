@@ -8,7 +8,7 @@ Lastly, pass the built up object as props to your React D3 Library Template Comp
 ###[Build Your Object](Templates#build_data)
 ###[Area Charts](Templates#area_chart)
 ###[Bar Charts](Templates#bar_chart)
-###Line Charts
+###[Line Charts](Templates#line_chart)
 ###Pie Charts
 ###Scatter Plots
 
@@ -106,5 +106,20 @@ This would have your first bar filled with the lemonChiffon color, the next with
 
 *<em>If you do not use data.fill, the default color of bars will be steel blue.</em>
 
+####.ticks(value)
+This will describe the space between ticks on your y-axis. The larger the value, the larger the space between y-axis ticks. The smaller the value, the smaller the space.
 
+```javascript
+data.ticks = 10;
+```
+Based on your data ranges, this number should appropriately reflect the spacing you would like.
 
+####.barClass(string)
+We can also provide class names to elements so we can reference them in our CSS file:
+`data.barClass` will apply a class name to the svg element surrounding the bar chart.
+As an example, we are giving our chart a class name of 'barChart' and can now make stylistic changes to it within our CSS.
+```javascript
+data.barClass = 'barChart';
+```
+
+##<a href='line_chart'>Line Chart</a>
