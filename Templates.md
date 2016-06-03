@@ -10,7 +10,7 @@ Lastly, pass the built up object as props to your React D3 Library Template Comp
 ###[Bar Charts](Templates#bar_chart)
 ###[Line Charts](Templates#line_chart)
 ###[Pie Charts](Templates#pie_chart)
-###Scatter Plots
+###[Scatter Plots](Templates#scatterplot)
 
 Building Up the Object:
 ##<a name='build_data'>data</a>
@@ -232,3 +232,24 @@ data.dataset = [
   ...
 ]
 ```
+
+####.colors(array)
+We can provide colors to each of the pie slices based on each element of our array. Our template will fill each pie slice based on the order of the array, so the first object in our dataset will be matched with the first color element in our colors array.
+```javascript
+data.colors = ["blue", "orange", "purple", 'green', 'red', "yellow", 'lemonChiffon'];
+```
+Note: If there are less colors provided than there are dataset objects, D3 will start to reassign colors.
+
+####.arcClass(string)
+We can also provide class names to elements so we can reference them in our CSS file:
+`data.arcClass` will apply a class name to the svg element holding your Pie Chart.
+As an example, we are giving our svg a class name of 'arcClass' and can now make stylistic changes to it within our CSS.
+```javascript
+data.arcClass = 'arc';
+```
+[(back to top)](Templates#top)
+
+
+##<a name='scatterplot'>Scatter Plot</a>
+
+####.dataset(object)
