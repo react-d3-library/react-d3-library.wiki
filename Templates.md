@@ -13,7 +13,7 @@ Lastly, pass the built up object as props to your React D3 Library Template Comp
 ###Scatter Plots
 
 Building Up the Object:
-##data
+##<a name='build_data'>data</a>
 Depending on which template you have chosen, we will guide you through building an object that when passed to the template component, will automate many of D3's functionality.
 
 Make a file for your object. We will refer to this object as data from now on.
