@@ -1,4 +1,4 @@
-If your d3 code has any functionality, such as, event listeners, transitions, etc that starts on load or when you are using canvas tags then you need to take one more step. 
+If your d3 code has any functionality(transitions and animations) that starts on load or when you are using canvas tags then you need to take one more step. 
 
 All of this functionality has to be put in a custom event listener we refer to as mount. This will include things like transitions or context for canvas tags.  In addition any variables that represent elements on the DOM have to be reselected.  As a rule any elements that represent DOM elements in your D3 code are not actual elements on the DOM.  Here is an example where the functionality as been placed in the on mount event listener.  
 
