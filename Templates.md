@@ -36,8 +36,7 @@ Next we will dive in to each individual template and the properties you can use 
 ##<a name='area_chart'>Area Chart</a>
 
 ####.dataset(array)
-Here is where we will provide the data for the chart.
-Should be an array of objects where the first property of each object is the x-value and the second is the y-value. Keep in mind, the x-values should be sorted in ascending order.
+We will be providing the data for our Area Chart as an array of objects. The first property of each object is the x-value and the second is the y-value. Keep in mind, the x-values should be sorted in ascending order.
 ```javascript
 data.dataset = [
   {xValue : 1, yValue: 40},
@@ -97,7 +96,7 @@ Also remember that if your margins in one direction exceed your svg size, you wi
 For Bar Chart, we can customize the y axis label name using this property.
 
 ```javascript
-data.y_display_name = 'Y VALUE';
+data.yAxisLabel = 'Y VALUE';
 ```
 
 ####.fill(optional)
@@ -138,7 +137,7 @@ data.barClass = 'barChart';
 ##<a name='line_chart'>Line Chart</a>
 
 ####.dataset(array)
-We will be providing our Line Chart an array of objects which will describe the line over a period of time. As the majority of line graphs describe some type of data through the course of time, this template will only be taking data in the appropriate javascript date format (%d-%b-%y).
+We will be providing the data for our Line Chart as an array of objects which will describe the line over a period of time. As the majority of line graphs describe some type of data through the course of time, this template will only be taking data in the appropriate javascript date format (%d-%b-%y).
 ```'25-Apr-16'```
 We will be adding more available formats very very soon!
 
@@ -216,7 +215,7 @@ data.lineClass = 'lineChart';
 ##<a name='pie_chart'>Pie Chart</a>
 
 ####.dataset(object)
-We will be providing our Pie Chart an array of objects which will describe the amount filled in per pie slice.
+We will be providing the data for our Pie Chart as an array of objects which will describe the amount filled in per pie slice.
 Our template will automatically calculate the appropriate percentages based on the values of the object.
 Each object will have a label property, whose value should be a string, that will display the label for that slice.
 It will also have a quantity property whose value, should be a non-negative integer, will represent the size of the pie slice.
@@ -252,3 +251,80 @@ data.arcClass = 'arc';
 ##<a name='scatterplot'>Scatter Plot</a>
 
 ####.dataset(object)
+We will be providing the data for our Scatter Plot as an array of objects which will describe the data points within the chart.
+Each object will have a y-value property, whose value should be a non-negative number, will represent the y-position of the data point.
+It will also have a x-value property, whose value should be a non-negative number, that will represent x-position of the data point.
+We can also describe differentiate between data point types by providing a type property, whose value should be a string, that will act as a label in the legend for each datapoint of that type.
+
+```javascript
+  {y_value: 5.1, x_value: 3.5, type: 'type 1'},
+  {y_value : 4.9, x_value: 3.0, type: 'type 1'},
+  {y_value: 4.7, x_value: 3.2, type: 'type 2'},
+  {y_value: 4.6, x_value: 3.1, type: 'type 2'},
+  {y_value: 5.0, x_value: 3.6, type: 'type 3'},
+  {y_value: 5.4, x_value: 3.9, type: 'type 4'},
+  ...
+]
+```
+####.margins(object)
+For the Scatter Plot, we can customize the margins of the svg elements by providing values that will be subtracted from the overall svg size.
+
+```javascript
+data.margins = {top: 20, right: 10, bottom: 0, left: 10}
+```
+Properties of data.margin can only be `top`, `right`, `bottom`, or `left`.
+The values of these properties can only be numerical, non-negative values.
+Also remember that if your margins in one direction exceed your svg size, you will not see your visualization!
+
+####.x_axis_class(string)
+We can also provide class names to elements so we can reference them in our CSS file:
+`data.x_axis_class` will apply a class name to the x-axis.
+As an example, we are giving our x-axis a class name of 'x' and can now make stylistic changes to it within our CSS.
+```javascript
+data.x_axis_class = 'x';
+```
+You can also add multiple classes separated by a space.
+```javascript
+data.x_axis_class = 'x axis';
+```
+####.y_axis_class(string)
+We can also provide class names to elements so we can reference them in our CSS file:
+`data.y_axis_class` will apply a class name to the y-axis.
+As an example, we are giving our y-axis a class name of 'y' and can now make stylistic changes to it within our CSS.
+```javascript
+data.y_axis_class = 'y';
+```
+You can also add multiple classes separated by a space.
+```javascript
+data.y_axis_class = 'y axis';
+```
+####.legend(string)
+We can also provide class names to elements so we can reference them in our CSS file:
+`data.legend` will apply a class name to the legend that the template will provide.
+As an example, we are giving our template a class name of 'legend' and can now make stylistic changes to it within our CSS.
+```javascript
+data.legend = 'legend';
+```
+####.dot_class(string)
+We can also provide class names to elements so we can reference them in our CSS file:
+`data.dot_class` will apply a class name to each dot on the Scatter Plot.
+As an example, we are giving our dots a class name of 'dot' and can now make stylistic changes to it within our CSS.
+```javascript
+data.dot_class = 'dot';
+```
+####.label(string)
+We can also provide class names to elements so we can reference them in our CSS file:
+`data.label` will apply a class name to the labels.
+As an example, we are giving our labels a class name of 'label' and can now make stylistic changes to it within our CSS.
+```javascript
+data.label = 'label';
+```
+####.x_display_name(string), .y_display_name(string)
+For Scatter Plot, we can customize the axis label names using these two properties.
+
+```javascript
+// Display names to run along x and y axis
+data.x_display_name = 'X VALUE';
+data.y_display_name = 'Y VALUE';
+```
+[(back to top)](Templates#top)
