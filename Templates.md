@@ -9,7 +9,7 @@ Lastly, pass the built up object as props to your React D3 Library Template Comp
 ###[Area Charts](Templates#area_chart)
 ###[Bar Charts](Templates#bar_chart)
 ###[Line Charts](Templates#line_chart)
-###Pie Charts
+###[Pie Charts](Templates#pie_chart)
 ###Scatter Plots
 
 Building Up the Object:
@@ -94,7 +94,7 @@ Properties of data.margin can only be `top`, `right`, `bottom`, or `left`.
 The values of these properties can only be numerical, non-negative values.
 Also remember that if your margins in one direction exceed your svg size, you will not see your visualization!
 
-####.y_display_name(string)
+####.yAxisLabel(string)
 For Bar Chart, we can customize the y axis label name using this property.
 
 ```javascript
@@ -155,3 +155,61 @@ data.dataset = [
   ...
 ]
 ```
+
+####.margins(object)
+For the Line Chart, we can customize the margins of the svg elements by providing values that will be subtracted from the overall svg size.
+
+```javascript
+data.margins = {top: 20, right: 10, bottom: 0, left: 10}
+```
+Properties of data.margin can only be `top`, `right`, `bottom`, or `left`.
+The values of these properties can only be numerical, non-negative values.
+Also remember that if your margins in one direction exceed your svg size, you will not see your visualization!
+
+####.orientXTicks(string)
+We can describe the orientation of the x-axis ticks by specifying ```'bottom'``` or ```'top'```.
+This will put the text of the ticks either above or below the x-axis.
+```javascript
+data.orientXTicks = 'bottom'
+```
+
+####.orientYTicks(string)
+We can describe the orientation of the y-axis ticks by specifying ```'left'``` or ```'right'```.
+This will put the text of the ticks either to the left or the right of the y-axis.
+```javascript
+data.orientYTicks = 'left'
+```
+
+####.XAxisClasses(string)
+We can also provide class names to elements so we can reference them in our CSS file:
+`data.XAxisClasses` will apply a class name to the x-axis.
+As an example, we are giving our x-axis a class name of 'lineChartX' and can now make stylistic changes to it within our CSS.
+```javascript
+data.XAxisClasses = 'lineChartX';
+```
+You can also add multiple classes separated by a space.
+```javascript
+data.XAxisClasses = 'lineChartX lineChartAxis';
+```
+
+####.YAxisClasses
+We can also provide class names to elements so we can reference them in our CSS file:
+`data.YAxisClasses` will apply a class name to the y-axis.
+As an example, we are giving our y-axis a class name of 'lineChartY' and can now make stylistic changes to it within our CSS.
+```javascript
+data.YAxisClasses = 'lineChartY';
+```
+You can also add multiple classes separated by a space.
+```javascript
+data.YAxisClasses = 'lineChartY lineChartAxis';
+```
+
+####.lineClass
+We can also provide class names to elements so we can reference them in our CSS file:
+`data.lineClass` will apply a class name to the line of your Line Chart.
+As an example, we are giving our line a class name of 'lineChart' and can now make stylistic changes to it within our CSS.
+```javascript
+data.lineClass = 'lineChart';
+```
+
+##<a href='pie_chart'>Pie Chart</a>
