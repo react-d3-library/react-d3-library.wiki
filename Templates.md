@@ -104,3 +104,5 @@ data.fill['lemonChiffon', 'aliceblue', 'sandybrown', 'darksalmon']
 ```
 This would have your first bar filled with the lemonChiffon color, the next with aliceblue, the third bar filled with sandybrown, and the fourth bar with darksalmon. If there are more bars after that, they will be filled with the default color that you have established which in this example is lemonChiffon.
 
+*<em>If you do not use data.fill, the default color of bars will be steel blue.</em>
+
