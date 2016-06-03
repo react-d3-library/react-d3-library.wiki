@@ -213,3 +213,5 @@ data.lineClass = 'lineChart';
 ```
 
 ##<a href='pie_chart'>Pie Chart</a>
+
+####.dataset(object)
