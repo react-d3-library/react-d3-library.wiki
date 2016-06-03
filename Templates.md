@@ -34,6 +34,7 @@ data.height = 750;
 Next we will dive in to each individual template and the properties you can use to customize them.
 
 ##<a name='area_chart'>Area Chart</a>
+Important! Don't forget to build your `data` [object](Templates#build_data) before proceeding to customizing your Template
 
 ####.dataset(array)
 We will be providing the data for our Area Chart as an array of objects. The first property of each object is the x-value and the second is the y-value. Keep in mind, the x-values should be sorted in ascending order.
