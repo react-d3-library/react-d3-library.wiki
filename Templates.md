@@ -135,7 +135,7 @@ As an example, we are giving our chart a class name of 'barChart' and can now ma
 data.barClass = 'barChart';
 ```
 
-##<a href='line_chart'>Line Chart</a>
+##<a name='line_chart'>Line Chart</a>
 
 ####.dataset(array)
 We will be providing our Line Chart an array of objects which will describe the line over a period of time. As the majority of line graphs describe some type of data through the course of time, this template will only be taking data in the appropriate javascript date format (%d-%b-%y).
@@ -212,6 +212,6 @@ As an example, we are giving our line a class name of 'lineChart' and can now ma
 data.lineClass = 'lineChart';
 ```
 
-##<a href='pie_chart'>Pie Chart</a>
+##<a name='pie_chart'>Pie Chart</a>
 
 ####.dataset(object)
