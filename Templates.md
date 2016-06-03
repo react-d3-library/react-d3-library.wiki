@@ -7,7 +7,7 @@ Lastly, pass the built up object as props to your React D3 Library Template Comp
 
 ###[Build Your Object](Templates#build_data)
 ###[Area Charts](Templates#area_chart)
-###Bar Charts
+###[Bar Charts](Templates#bar_chart)
 ###Line Charts
 ###Pie Charts
 ###Scatter Plots
@@ -34,7 +34,7 @@ data.height = 750;
 
 Next we will dive in to each individual template and the properties you can use to customize them.
 
-###<a name='area_chart'>Area Chart</a>
+##<a name='area_chart'>Area Chart</a>
 
 ####.x_display_name, .y_display_name
 For Area Chart, we can customize the axis label names using these two properties.
@@ -69,7 +69,7 @@ data.dataset = [
 ]
 ```
 
-###<a name='bar_chart'>Bar Chart</a>
+##<a name='bar_chart'>Bar Chart</a>
 
 ####.margins
 For the Area Chart, we can customize the margins of the svg elements by providing values that will be subtracted from the overall svg size.
