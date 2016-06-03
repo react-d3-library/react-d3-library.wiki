@@ -35,7 +35,6 @@ data.height = 750;
 Next we will dive in to each individual template and the properties you can use to customize them.
 
 ##<a name='area_chart'>Area Chart</a>
-[(back to top)](Templates#top)
 
 ####.dataset(array)
 Here is where we will provide the data for the chart.
@@ -69,10 +68,9 @@ As an example, we are giving our area a class name of 'area' and can now make st
 ####.axisLine_class(string)
 We can also do the same for our axis lines.
 `data.axisLine_class = 'axisLine';`
-
+[(back to top)](Templates#top)
 
 ##<a name='bar_chart'>Bar Chart</a>
-[(back to top)](Templates#top)
 
 ####.dataset(array)
 We will be providing the data for the Bar Chart as an array of objects. Each object will have a label property whose value is the name, or category, of that specific bar. The other property will be a value property that will describe the height of the bar.
@@ -136,9 +134,9 @@ As an example, we are giving our chart a class name of 'barChart' and can now ma
 ```javascript
 data.barClass = 'barChart';
 ```
+[(back to top)](Templates#top)
 
 ##<a name='line_chart'>Line Chart</a>
-[(back to top)](Templates#top)
 
 ####.dataset(array)
 We will be providing our Line Chart an array of objects which will describe the line over a period of time. As the majority of line graphs describe some type of data through the course of time, this template will only be taking data in the appropriate javascript date format (%d-%b-%y).
@@ -214,8 +212,8 @@ As an example, we are giving our line a class name of 'lineChart' and can now ma
 ```javascript
 data.lineClass = 'lineChart';
 ```
+[(back to top)](Templates#top)
 
 ##<a name='pie_chart'>Pie Chart</a>
-[(back to top)](Templates#top)
 
 ####.dataset(object)
