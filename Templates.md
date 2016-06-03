@@ -12,7 +12,6 @@ Lastly, pass the built up object as props to your React D3 Library Template Comp
 ###[Pie Charts](Templates#pie_chart)
 ###[Scatter Plots](Templates#scatterplot)
 
-Building Up the Object:
 ##<a name='build_data'>data</a>
 Depending on which template you have chosen, we will guide you through building an object that when passed to the template component, will automate many of D3's functionality.
 
