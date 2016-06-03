@@ -1,12 +1,20 @@
 Our templates will use pre-composed React Components that will take an object as props.
+This object will hold the raw data for your template as well as information that will help you customize your chart.
 
 After building up this object, require in our library, create the React Component D3 template that you would like to use, then set the state.
 
 Lastly, pass the built up object as props to your React D3 Library Template Component, and you're good to go.
 
+###[Build Your Object](Templates#build_data)
+###[Area Charts](Templates#area_chart)
+###Bar Charts
+###Line Charts
+###Pie Charts
+###Scatter Plots
+
 Building Up the Object:
 ##data
-Depending on which template you have chosen, we will guide you through building an object that when passed to the template component, which automate many of D3's functionality.
+Depending on which template you have chosen, we will guide you through building an object that when passed to the template component, will automate many of D3's functionality.
 
 Make a file for your object. We will refer to this object as data from now on.
 
@@ -26,7 +34,7 @@ data.height = 750;
 
 Next we will dive in to each individual template and the properties you can use to customize them.
 
-###Area Chart
+###<a name='area_chart'>Area Chart</a>
 
 ####.x_display_name, .y_display_name
 For Area Chart, we can customize the axis label names using these two properties.
