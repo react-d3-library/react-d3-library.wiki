@@ -98,6 +98,7 @@ data.fill = ['lemonChiffon']
 All bars will now be filled with your excellent choice!
 
 If you add more colors, each subsequent color will then fill the next bar, and will revert back to the default color if there are less colors than data points.
+
 ```javascript
 data.fill['lemonChiffon', 'aliceblue', 'sandybrown', 'darksalmon']
 ```
